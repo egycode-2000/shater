@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>شاطر — ألعاب تعليمية للأطفال</title>
+  <meta name="description" content="ألعاب تعليمية للأطفال من ٢ لـ ٥ سنين: الألوان والعد والأشكال والحيوانات والذاكرة وصور العيلة">
+  <meta name="theme-color" content="#7DD3FC">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="شاطر">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- الشاشة الرئيسية -->
+    <section id="home" class="screen">
+      <header class="home-top">
+        <button id="lock" class="lock" aria-label="وضع ولى الأمر"><span class="ring"></span>🔒</button>
+        <div id="lock-tip" class="lock-tip">اضغط مطولاً ٣ ثوانى</div>
+        <button id="home-mascot" class="home-mascot" aria-label="الكتكوت"></button>
+        <button id="album-btn" class="album-btn" aria-label="ألبوم الملصقات">⭐<b id="sticker-count">0</b></button>
+      </header>
+      <div id="home-grid" class="home-grid"></div>
+    </section>
+
+    <!-- شاشة اللعبة -->
+    <section id="game" class="screen">
+      <header class="game-top">
+        <button id="g-home" class="round-btn" aria-label="البيت">🏠</button>
+        <div id="g-progress" class="g-progress"></div>
+        <button id="g-replay" class="round-btn" aria-label="اسمع تانى">🔊</button>
+      </header>
+      <main id="game-area" class="game-area"></main>
+      <div id="g-mascot" class="g-mascot"></div>
+      <div id="overlay" class="overlay"></div>
+    </section>
+
+    <!-- ألبوم الملصقات -->
+    <section id="album" class="screen">
+      <header class="game-top">
+        <button id="album-back" class="round-btn" aria-label="البيت">🏠</button>
+        <div class="album-title">⭐ <span id="album-count"></span></div>
+        <span class="round-btn ghost"></span>
+      </header>
+      <div id="album-grid" class="album-grid"></div>
+    </section>
+
+    <!-- وضع ولى الأمر -->
+    <section id="parent" class="screen">
+      <header class="parent-top">
+        <h2>وضع ولى الأمر</h2>
+        <button id="parent-close" class="p-close" aria-label="إغلاق">✕</button>
+      </header>
+      <div id="parent-body" class="parent-body"></div>
+    </section>
+
+    <!-- جولة التعريف / إيه الجديد -->
+    <section id="welcome" class="screen"></section>
+
+    <div id="fx" class="fx" aria-hidden="true"></div>
+  </div>
+
+  <script src="js/content.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/drag.js"></script>
+  <script src="js/games/balloons.js"></script>
+  <script src="js/games/counting.js"></script>
+  <script src="js/games/family.js"></script>
+  <script src="js/games/shapes.js"></script>
+  <script src="js/games/collect.js"></script>
+  <script src="js/games/animals.js"></script>
+  <script src="js/games/memory.js"></script>
+  <script src="js/parent.js"></script>
+  <script src="js/whatsnew.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
